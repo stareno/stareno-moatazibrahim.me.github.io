@@ -6,6 +6,8 @@
     <meta name="description" content="Moataz Mostafa Ali Ibrahim — Cybersecurity Analyst and IT Support Specialist portfolio." />
     <title>Moataz Ibrahim | Cybersecurity Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
     <script>
       tailwind.config = {
         theme: {
@@ -31,27 +33,10 @@
         }
       };
     </script>
-    <style>
-      :root {
-        color-scheme: dark;
-      }
-      html {
-        scroll-behavior: smooth;
-      }
-      body {
-        font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
-      }
-      .glass {
-        backdrop-filter: blur(18px);
-        background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.55));
-      }
-      .grid-overlay {
-        background-image: linear-gradient(rgba(52, 213, 224, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(52, 213, 224, 0.08) 1px, transparent 1px);
-        background-size: 32px 32px;
-      }
-    </style>
   </head>
   <body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+    <div class="page-shell">
+    <div id="particles-js" class="particle-layer" aria-hidden="true"></div>
     <div class="absolute inset-0 -z-10 overflow-hidden">
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(52,211,153,0.18),_transparent_35%),radial-gradient(circle_at_80%_20%,_rgba(34,211,238,0.16),_transparent_25%)]"></div>
       <div class="grid-overlay absolute inset-0 opacity-40"></div>
@@ -60,7 +45,7 @@
     <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur-xl">
       <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <a href="#top" class="flex items-center gap-3 text-sm font-semibold tracking-[0.28em] text-cyan-300 uppercase">
-          <img src="headshot.png" alt="Moataz Ibrahim" class="h-10 w-10 rounded-full border border-cyan-400/30 object-cover shadow-[0_0_10px_rgba(6,182,212,0.3)]">
+          <img src="images/headshot.png" alt="Moataz Ibrahim" class="h-10 w-10 rounded-full border border-cyan-400/30 object-cover shadow-[0_0_10px_rgba(6,182,212,0.3)]">
           <span class="hidden sm:inline">Moataz Ibrahim</span>
         </a>
         <button id="menuToggle" class="rounded-full border border-cyan-400/20 bg-cyan-400/10 p-2 text-cyan-300 md:hidden" aria-label="Toggle navigation">
@@ -89,7 +74,7 @@
 
     <main id="top" class="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
       <section id="hero" class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-        <div class="glass rounded-[2rem] border border-cyan-400/20 p-6 shadow-neon sm:p-8 lg:p-10">
+        <div class="hero-fade glass rounded-[2rem] border border-cyan-400/20 p-6 shadow-neon sm:p-8 lg:p-10">
           <div class="flex flex-col gap-8 xl:flex-row xl:items-center xl:justify-between">
             <div class="flex-1">
               <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.3em] text-cyan-300">
@@ -113,12 +98,12 @@
               </div>
             </div>
             <div class="flex justify-center xl:justify-end">
-              <img src="headshot.png" alt="Moataz Ibrahim portrait" class="h-[260px] w-[220px] rounded-full border border-cyan-400/40 object-cover shadow-[0_0_20px_rgba(6,182,212,0.4)] sm:h-[320px] sm:w-[270px]" />
+              <img src="images/headshot.png" alt="Moataz Ibrahim portrait" class="h-[260px] w-[220px] rounded-full border border-cyan-400/40 object-cover shadow-[0_0_20px_rgba(6,182,212,0.4)] sm:h-[320px] sm:w-[270px]" />
             </div>
           </div>
         </div>
 
-        <div class="glass rounded-[2rem] border border-emerald-400/20 p-6 shadow-neon sm:p-8">
+        <div class="hero-fade delay-2 glass rounded-[2rem] border border-emerald-400/20 p-6 shadow-neon sm:p-8">
           <div class="flex items-center justify-between">
             <div>
               <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Current focus</p>
@@ -145,10 +130,10 @@
         </div>
       </section>
 
-      <section id="about" class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
+      <section id="about" class="reveal rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
         <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div class="flex justify-center lg:justify-start">
-            <img src="full-body.png" alt="Moataz Ibrahim in a professional portrait" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
+            <img src="images/full-body.png" alt="Moataz Ibrahim in a professional portrait" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
           </div>
           <div class="space-y-4">
             <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">About Me</p>
@@ -159,7 +144,7 @@
         </div>
       </section>
 
-      <section id="skills" class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
+      <section id="skills" class="reveal rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
         <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Technical skill stack</p>
@@ -219,21 +204,21 @@
           </article>
           </div>
           <div class="flex justify-center lg:justify-end">
-            <img src="full-body (1).png" alt="Moataz in a technical posture" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
+            <img src="images/full-body (1).png" alt="Moataz in a technical posture" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
           </div>
         </div>
       </section>
 
-      <section id="experience" class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
+      <section id="experience" class="reveal rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
         <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <div class="flex justify-center lg:justify-start">
-            <img src="full-body (2).png" alt="Moataz during professional experience" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
+            <img src="images/full-body (2).png" alt="Moataz during professional experience" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
           </div>
           <div>
             <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Professional experience</p>
             <h2 class="mt-2 text-3xl font-semibold text-white">A mix of virtual simulations, security analysis, and hands-on support.</h2>
             <div class="mt-8 space-y-4">
-              <div class="rounded-2xl border border-cyan-400/20 bg-slate-950/70 p-4">
+              <div class="reveal rounded-2xl border border-cyan-400/20 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-cyan-400/50 hover:bg-slate-900/80 hover:shadow-[0_10px_25px_-5px_rgba(6,182,212,0.25)]">
                 <div class="flex items-center justify-between gap-3">
                   <div>
                     <p class="text-lg font-semibold text-white">Cybersecurity Virtual Experience Program</p>
@@ -243,7 +228,7 @@
                 </div>
                 <p class="mt-3 text-sm leading-7 text-slate-400">Functioned as a security awareness analyst, identifying phishing patterns, decoding logs, and recommending training improvements for vulnerable business units.</p>
               </div>
-              <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+              <div class="reveal rounded-2xl border border-white/10 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-emerald-400/40 hover:bg-slate-900/80 hover:shadow-[0_10px_25px_-5px_rgba(52,211,153,0.2)]">
                 <div class="flex items-center justify-between gap-3">
                   <div>
                     <p class="text-lg font-semibold text-white">General IT & Technical Support Specialist</p>
@@ -258,7 +243,7 @@
         </div>
       </section>
 
-      <section id="projects" class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
+      <section id="projects" class="reveal rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
         <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Hands-on projects</p>
@@ -310,22 +295,22 @@
             </article>
           </div>
           <div class="flex justify-center lg:justify-end">
-            <img src="full-body (3).png" alt="Moataz with homelab project materials" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
+            <img src="images/full-body (3).png" alt="Moataz with homelab project materials" class="w-full max-w-[320px] rounded-[1.5rem] border border-cyan-400/20 object-contain max-h-[380px] shadow-[0_0_20px_rgba(6,182,212,0.18)]" />
           </div>
         </div>
       </section>
 
-      <section id="certifications" class="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+      <section id="certifications" class="reveal grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
         <div class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
           <p class="text-sm uppercase tracking-[0.3em] text-emerald-300">Education & credentials</p>
           <h2 class="mt-2 text-3xl font-semibold text-white">Continual growth through formal study and specialized training.</h2>
           <div class="mt-8 space-y-4">
-            <div class="rounded-2xl border border-cyan-400/20 bg-slate-950/70 p-4">
+            <div class="reveal rounded-2xl border border-cyan-400/20 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-cyan-400/50 hover:bg-slate-900/80 hover:shadow-[0_10px_25px_-5px_rgba(6,182,212,0.25)]">
               <p class="text-lg font-semibold text-white">Bachelor of Science in Computer Science</p>
               <p class="mt-1 text-sm text-cyan-300">University of the People (UoPeople) • 2026 – Present</p>
               <p class="mt-3 text-sm leading-7 text-slate-400">Focus: advanced computing logistics, secure network topologies, and database integrity.</p>
             </div>
-            <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <div class="reveal rounded-2xl border border-white/10 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-emerald-400/40 hover:bg-slate-900/80 hover:shadow-[0_10px_25px_-5px_rgba(52,211,153,0.2)]">
               <p class="text-lg font-semibold text-white">Relevant training</p>
               <p class="mt-3 text-sm leading-7 text-slate-400">Computer Network Fundamentals — ITI, CompTIA Network+ — LinkedIn Learning, Learning Python for Cybersecurity — LinkedIn Learning, Linux Administration & Identity Management — LinkedIn Learning.</p>
             </div>
@@ -334,15 +319,15 @@
         <div class="rounded-[2rem] border border-cyan-400/20 bg-slate-900/70 p-6 sm:p-8">
           <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Certifications</p>
           <div class="mt-6 space-y-3">
-            <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <div class="reveal rounded-2xl border border-white/10 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-slate-900/80 hover:shadow-[0_8px_20px_-5px_rgba(6,182,212,0.2)]">
               <p class="font-semibold text-white">Certified in Cybersecurity (CC)</p>
               <p class="mt-1 text-sm text-slate-400">ISC2 • Active Member</p>
             </div>
-            <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <div class="reveal rounded-2xl border border-white/10 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-slate-900/80 hover:shadow-[0_8px_20px_-5px_rgba(6,182,212,0.2)]">
               <p class="font-semibold text-white">CompTIA Cybersecurity Analyst (CySA+)</p>
               <p class="mt-1 text-sm text-slate-400">In Progress / Self-Study</p>
             </div>
-            <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <div class="reveal rounded-2xl border border-white/10 bg-slate-950/70 p-4 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-slate-900/80 hover:shadow-[0_8px_20px_-5px_rgba(6,182,212,0.2)]">
               <p class="font-semibold text-white">Languages</p>
               <p class="mt-1 text-sm text-slate-400">Arabic — Native proficiency<br />English — Professional Working Proficiency</p>
             </div>
@@ -350,7 +335,7 @@
         </div>
       </section>
 
-      <section id="contact" class="rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
+      <section id="contact" class="reveal rounded-[2rem] border border-white/10 bg-slate-900/70 p-6 sm:p-8">
         <div class="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
           <div>
             <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Contact</p>
@@ -394,23 +379,7 @@
       <p>© 2026 Moataz Mostafa Ali Ibrahim. Designed for a modern cybersecurity presence.</p>
     </footer>
 
-    <script>
-      const menuToggle = document.getElementById('menuToggle');
-      const mobileMenu = document.getElementById('mobileMenu');
-      menuToggle?.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
-
-      const form = document.getElementById('contactForm');
-      const formStatus = document.getElementById('formStatus');
-      form?.addEventListener('submit', (event) => {
-        event.preventDefault();
-        formStatus.textContent = 'Thanks for reaching out — this form is ready to be wired to an API later.';
-        form.reset();
-      });
-
-      function downloadCV() {
-        const content = `MOATAZ MOSTAFA ALI IBRAHIM\nAswan, Egypt | +20 115 623 7873 | stareno2020@gmail.com | linkedin.com/in/moataz-ibrahim-a312b51aa\n\nPROFESSIONAL SUMMARY\nDedicated, growth-minded, and detail-oriented Cybersecurity Analyst and Computer Science student with hands-on experience in Python scripting, Linux log analysis, and SIEM administration. Proficient in simulating real-world detection, log decoding, and triage scenarios using the MITRE ATT&CK framework and enterprise security tools. Passionate about threat hunting, incident response, and embedding AI automation into security workflows. Available immediately, open to international relocation, and fully prepared for 24/7 rotational shifts in a high-performance CSIRT/SOC environment.\n\nTECHNICAL SKILLS\nSIEM & Monitoring: LogRhythm, Splunk, ELK Stack, Wazuh, EDR Consoles\nFrameworks & Analysis: MITRE ATT&CK, Incident Handling, Root Cause Analysis, Security Playbooks, Incident Triage, Vulnerability Assessment, Risk Analysis\nNetworking & Cloud: TCP/IP, OSI Model, DNS, IP Routing, Wi-Fi Architectures, Wireshark, Nmap, Cloud Security Concepts\nScripting, AI & OS: Python, Bash, Agentic AI Tools (Claude Code, PowerShell), Linux (Ubuntu, Debian), Windows Server/OS, Active Directory\nSoft Skills: Technical Documentation, Incident Reporting, Cross-functional Communication, Time Management\n\nCERTIFICATIONS & TRAINING\nCertified in Cybersecurity (CC) – ISC2 (Active Member)\nCompTIA Cybersecurity Analyst (CySA+) – In Progress / Self-Study\nComputer Network Fundamentals – Information Technology Institute (ITI)\nCompTIA Network+ – LinkedIn Learning\nLearning Python (Cybersecurity Use Cases) – LinkedIn Learning\nLinux Administration & Identity Management – LinkedIn Learning\n\nEXPERIENCE\nCybersecurity Virtual Experience Program – Mastercard via Forage (06/2026)\nGeneral IT & Technical Support Specialist – Self-Employed (2015 – Present)\n\nPROJECTS\nLinux Log Parser (auth.log)\nTCP Port Scanner\nSIEM & Incident Triage Simulations\n\nEDUCATION\nBachelor of Science in Computer Science – University of the People (2026 – Present)\n\nLANGUAGES\nArabic: Native proficiency\nEnglish: Professional Working Proficiency`;
+    <script src="js/main.js"></script>ent Triage Simulations\n\nEDUCATION\nBachelor of Science in Computer Science – University of the People (2026 – Present)\n\nLANGUAGES\nArabic: Native proficiency\nEnglish: Professional Working Proficiency`;
         const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
